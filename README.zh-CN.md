@@ -1,9 +1,9 @@
 # s2s
 
 Signal-to-Service 映射引擎：配置驱动的 CAN ↔ DDS ↔ SOME/IP 桥接，
-纯 Racket，构建在家族协议包之上——[`dbc`](https://github.com/turlamai/dbc)
-（CAN 数据库）、[`dds`](https://github.com/turlamai/dds)（RTPS/DDS）、
-[`someip`](https://github.com/turlamai/someip)（SOME/IP）。Adaptive
+纯 Racket，构建在家族协议包之上——[`dbc`](https://github.com/turlamai-labs/dbc)
+（CAN 数据库）、[`dds`](https://github.com/turlamai-labs/dds)（RTPS/DDS）、
+[`someip`](https://github.com/turlamai-labs/someip)（SOME/IP）。Adaptive
 AUTOSAR 信号转服务（S2S）的用户态实现。
 
 ## 示例

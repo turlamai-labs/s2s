@@ -7,7 +7,7 @@
 (define version "0.1")
 
 ;; dbc/someip/dds are the family's protocol packages (github
-;; turlamai/*, dbc also on the catalog); rackunit-lib stays a runtime
+;; turlamai-labs/*, dbc also on the catalog); rackunit-lib stays a runtime
 ;; dep because test/ ships inside this package (someip/dds precedent).
 (define deps '("base" "rackunit-lib" "dbc" "someip" "dds" "canbus"))
 

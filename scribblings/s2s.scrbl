@@ -7,9 +7,9 @@
 
 S2S bridges the CAN signal world and the service world (DDS topics,
 SOME/IP events) with a config-driven routing engine, on top of the
-family's @hyperlink["https://github.com/turlamai/dbc"]{dbc},
-@hyperlink["https://github.com/turlamai/dds"]{dds} and
-@hyperlink["https://github.com/turlamai/someip"]{someip} packages - the user-space
+family's @hyperlink["https://github.com/turlamai-labs/dbc"]{dbc},
+@hyperlink["https://github.com/turlamai-labs/dds"]{dds} and
+@hyperlink["https://github.com/turlamai-labs/someip"]{someip} packages - the user-space
 take on Adaptive AUTOSAR's Signal-to-Service conversion.
 
 @table-of-contents[]
