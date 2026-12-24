@@ -2,9 +2,9 @@
 
 Signal-to-Service mapping engine: config-driven CAN ↔ DDS ↔ SOME/IP
 bridging in pure Racket, on top of the family's protocol packages —
-[`dbc`](https://github.com/turlamai/dbc) (CAN database),
-[`dds`](https://github.com/turlamai/dds) (RTPS/DDS),
-[`someip`](https://github.com/turlamai/someip) (SOME/IP). The
+[`dbc`](https://github.com/turlamai-labs/dbc) (CAN database),
+[`dds`](https://github.com/turlamai-labs/dds) (RTPS/DDS),
+[`someip`](https://github.com/turlamai-labs/someip) (SOME/IP). The
 user-space take on Adaptive AUTOSAR's Signal-to-Service conversion.
 
 ## Example
